@@ -1,0 +1,4 @@
+interface:
+  display_name: "电脑功耗、温控与风扇诊断"
+  short_description: "跨平台核对供电、温度、限频和风扇接口，并用同负载复测改动"
+  default_prompt: "使用 $pc-power-thermal 识别这台电脑的传感器和原厂控制接口，先只读诊断，再给出可回退的验证方案。"

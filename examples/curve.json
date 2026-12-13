@@ -1,0 +1,10 @@
+{
+  "sensor": "demo_package_c",
+  "units": "rpm",
+  "cooling_hysteresis_c": 2,
+  "channels": [
+    {"name":"demo_left","min":1500,"max":4500},
+    {"name":"demo_right","min":1200,"max":3900}
+  ],
+  "points": [[35,1500,1200],[55,2300,1900],[75,3600,3000],[88,4500,3900]]
+}

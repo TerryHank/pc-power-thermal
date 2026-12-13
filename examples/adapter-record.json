@@ -1,0 +1,11 @@
+{
+  "schema": "pc-power-thermal/adapter-1",
+  "purpose": "documentation only; not executable",
+  "status": "candidate",
+  "identity": {"os": null, "vendor": null, "product": null, "board": null, "bios": null, "ec": null, "driver": null, "artifact_sha256": null},
+  "channel": {"name": "fan0_rpm", "provider": null, "units": "rpm", "width": null, "signed": null, "scale": null, "invalid_values": [], "sample_interval_s": null},
+  "observation": {"source": null, "selector": null, "response_status": null, "readback": null, "independent_check": null},
+  "control": {"verified": false, "scope": null, "owner": null, "prior_state": null, "restore_method": null, "failure_behavior": null},
+  "experiments": [],
+  "unknowns": ["Device and channel mapping have not been established."]
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+*.etl
+*.aml
+*.dv
+*.dvx
+*.sys
+*.dll
+*.exe
+.DS_Store
+.env
+.env.*

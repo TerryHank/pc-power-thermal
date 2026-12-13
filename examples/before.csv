@@ -1,0 +1,10 @@
+elapsed_s,phase,ac_online,load_pct,package_w,dtt_pl1_w,hinge_c,pl1,core_thermal,work_per_s
+0,steady,1,90,27,25,44,0,0,101
+15,steady,1,88,23,25,45,1,0,102
+30,steady,1,90,22,25,46,1,0,99
+45,steady,1,89,21,24,46,1,0,98
+60,steady,1,88,22,24,47,1,0,103
+75,steady,1,90,22,23,47,1,0,100
+90,steady,1,89,22,23,48,1,0,99
+105,steady,1,88,22,23,48,1,0,102
+120,steady,1,89,22,23,48,1,0,99
